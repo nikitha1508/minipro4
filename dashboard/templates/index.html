@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Automation Test Execution Dashboard</title>
+    <style>
+        body {
+            background-color: #f5f7fa;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #222;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            background-color: #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #0078d4;
+            color: white;
+            font-size: 16px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #e9f3ff;
+        }
+
+        td.pass {
+            color: green;
+            font-weight: bold;
+        }
+
+        td.fail {
+            color: red;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 30px;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Automation Test Execution Dashboard</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Test Name</th>
+                <th>Status</th>
+                <th>Expected</th>
+                <th>Actual</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>5 × 4</td>
+                <td class="pass">PASS</td>
+                <td>20</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>8 + 12</td>
+                <td class="pass">PASS</td>
+                <td>20</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>15 ÷ 3</td>
+                <td class="pass">PASS</td>
+                <td>5</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>10 - 6</td>
+                <td class="fail">FAIL</td>
+                <td>4</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <footer>
+        <p>© 2025 Automated Test Execution System</p>
+    </footer>
+</body>
+</html>
